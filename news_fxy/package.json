@@ -1,0 +1,15 @@
+{
+  "name": "news-app",
+  "version": "1.0.0",
+  "description": "新闻列表应用",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uni-app dev",
+    "build": "uni-app build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["uni-app", "news"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
